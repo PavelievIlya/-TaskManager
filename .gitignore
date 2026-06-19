@@ -1,0 +1,33 @@
+# Результаты сборки
+bin/
+obj/
+*.user
+*.suo
+*.sln.docstates
+
+# Visual Studio
+.vs/
+*.vspscc
+*.vssscc
+
+# Пользовательские файлы
+*.userosscache
+
+# Rider
+.idea/
+
+# NuGet
+packages/
+*.nupkg
+
+# Публикация
+*.pubxml
+*.publishproj
+
+# Результаты тестов
+TestResults/
+*.trx
+
+# Резервные/временные файлы
+*.bak
+*.tmp
